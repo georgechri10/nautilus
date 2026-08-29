@@ -9,7 +9,7 @@ Two-goal-lead collapse data ("led by 2 goals, failed to win") for football betti
 - `fd_odds.tgz` — football-data.co.uk odds archives: 20 European leagues × 5 seasons + 16 worldwide league files (closing 1X2, O/U 2.5 where available).
 - `keep_comps.json` / `espn_comps.json` — competition filter and full harvested list.
 
-- `world_matches_odds.csv.gz` - world dataset joined with de-vigged Pinnacle/average closing 1X2 (36,803 matches, 23 leagues) and closing O/U 2.5 (20,106 matches, 12 European leagues). Empty odds fields = no odds source for that competition (cups, minor South American leagues, UEFA comps).
+- `world_matches_odds.csv.gz` - world dataset joined with de-vigged Pinnacle/average closing 1X2 (38,694 matches) and closing O/U 2.5 (22,595 matches) - football-data closing plus Polymarket closing fills for 2025-26 UEFA comps, major cups and South American leagues. Empty odds fields = no odds source for that competition (cups, minor South American leagues, UEFA comps).
 
 ## Sources
 ESPN public event feeds (timelines), football-data.co.uk (odds), Polymarket Gamma/CLOB (closing prices). Collected 2026-08-29.
